@@ -1,0 +1,26 @@
+{
+  "Type": "UnencryptedConfiguration",
+  "NetworkConfigurations": [
+    {
+      "GUID": "{8c6f1b3e-2c7f-4a5b-b1c3-1b8f0e3f1234}",
+      "Name": "ScamrVPN",
+      "Type": "VPN",
+      "VPN": {
+        "Type": "WireGuard",
+        "Host": "212.8.252.66",
+        "WireGuard": {
+          "PrivateKey": "kBmqhc94Kl1F64h0u0oCWSttERajeVpso91v9AOt5W0=",
+          "Peers": [
+            {
+              "PublicKey": "oO/Q3E6nFyEE1Nl7QqyCoM009/XZtcM+jlRMGmXIrWc=",
+              "AllowedIPs": ["0.0.0.0/0", "::/0"],
+              "Endpoint": "212.8.252.66:51820"
+            }
+          ],
+          "Addresses": ["10.2.0.2/32"],
+          "DNS": ["10.2.0.1"]
+        }
+      }
+    }
+  ]
+}
